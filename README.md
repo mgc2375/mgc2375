@@ -68,9 +68,9 @@ MPhys - University of Exeter | Lead AI Developer - HLN Group | Founder/CEO - Hel
 <!-- REPO-LANGS:START -->
 | Repository | Languages |
 |------------|-----------|
+| [iOS-Rat-chain-26.3.1-27.1](https://github.com/mgc2375/iOS-Rat-chain-26.3.1-27.1) | Python, JavaScript, HTML, Swift, C |
 | [auto-finance](https://github.com/mgc2375/auto-finance) | — *(no code detected)* |
 | [rust-agent-runtime](https://github.com/mgc2375/rust-agent-runtime) | Rust |
-| [iOS-Rat-chain-26.3.1-27.1](https://github.com/mgc2375/iOS-Rat-chain-26.3.1-27.1) | Python, JavaScript, HTML, Swift, C |
 | [dcap](https://github.com/mgc2375/dcap) | Python |
 | [Weigh-transposition-benchmarks-](https://github.com/mgc2375/Weigh-transposition-benchmarks-) | — *(no code detected)* |
 | [lai](https://github.com/mgc2375/lai) | Go, Shell, C++, Python, HTML, CMake, Makefile |
@@ -96,11 +96,11 @@ MPhys - University of Exeter | Lead AI Developer - HLN Group | Founder/CEO - Hel
 <!-- PROJECTS:START -->
 **Public**
 
+- **[iOS-Rat-chain-26.3.1-27.1](https://github.com/mgc2375/iOS-Rat-chain-26.3.1-27.1)** — IOS rat chain built from the skeleton of DARKSWORD exploit but with modern CVEs and modelled after NSO Pegasus in terms of functionality   
+  `Python` · `JavaScript` · `HTML`
 - **[auto-finance](https://github.com/mgc2375/auto-finance)**
 - **[rust-agent-runtime](https://github.com/mgc2375/rust-agent-runtime)**   
   `Rust`
-- **[iOS-Rat-chain-26.3.1-27.1](https://github.com/mgc2375/iOS-Rat-chain-26.3.1-27.1)** — IOS rat chain built from the skeleton of DARKSWORD exploit but with modern CVEs and modelled after NSO Pegasus in terms of functionality   
-  `Python` · `JavaScript` · `HTML`
 - **[dcap](https://github.com/mgc2375/dcap)** — This is a work in progress solution to the model context protocol   
   `Python`
 - **[Weigh-transposition-benchmarks-](https://github.com/mgc2375/Weigh-transposition-benchmarks-)** — Benchmark test for weight transposition - distillation of skills via direct weight editing executed via transposition. Testing transposition of GLM 5.3 skills into qwen 2.5 coder
