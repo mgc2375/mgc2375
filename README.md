@@ -83,7 +83,7 @@ MPhys - University of Exeter | Lead AI Developer - HLN Group | Founder/CEO - Hel
 | iOS-27.2.1-0-click-persistent-RCE-kernel-root- *(private)* | — *(no code detected)* |
 | Helix-Lock *(private)* | Makefile, CMake, C, C++, Inno Setup, TypeScript |
 | Helix-Lock-Dongle *(private)* | Makefile, C++, CMake, C, Inno Setup, TypeScript |
-| Compliance-check *(private)* | Python, C#, JavaScript, HTML, CSS, Shell, Batchfile |
+| Compliance-check *(private)* | Python, C#, JavaScript, PowerShell, HTML, CSS, Shell, Batchfile |
 | waitlist-site *(private)* | HTML, JavaScript |
 | uk-eurocode-calcs *(private)* | Python, JavaScript, Cython, C, HTML, Jupyter Notebook, Jinja, XSLT, CSS, C++, Fortran, PowerShell, TeX, Meson, Go Template, Roff, Shell, R, Makefile, Lua, Smarty |
 | openclaw-gateway *(private)* | Shell |
