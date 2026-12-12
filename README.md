@@ -37,11 +37,11 @@ MPhys - University of Exeter | Lead AI Developer - HLN Group | Founder/CEO - Hel
 ![Go](https://img.shields.io/badge/Go-00ADD8?style=flat-square&logo=go&logoColor=white)
 ![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=flat-square&logo=jupyter&logoColor=white)
 ![Rust](https://img.shields.io/badge/Rust-000000?style=flat-square&logo=rust&logoColor=white)
-![Fortran](https://img.shields.io/badge/Fortran-734F96?style=flat-square&logo=fortran&logoColor=white)
+![C#](https://img.shields.io/badge/C%23-512BD4?style=flat-square&logo=csharp&logoColor=white)
 ![PowerShell](https://img.shields.io/badge/PowerShell-5391FE?style=flat-square&logo=powershell&logoColor=white)
+![Fortran](https://img.shields.io/badge/Fortran-734F96?style=flat-square&logo=fortran&logoColor=white)
 ![Ruby](https://img.shields.io/badge/Ruby-CC342D?style=flat-square&logo=ruby&logoColor=white)
 ![Meson](https://img.shields.io/badge/Meson-007800?style=flat-square&logo=meson&logoColor=white)
-![C#](https://img.shields.io/badge/C%23-512BD4?style=flat-square&logo=csharp&logoColor=white)
 ![Roff](https://img.shields.io/badge/Roff-ECDEBE?style=flat-square&logoColor=black)
 ![PL/pgSQL](https://img.shields.io/badge/PL%2FpgSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
 ![Docker](https://img.shields.io/badge/Dockerfile-2496ED?style=flat-square&logo=docker&logoColor=white)
@@ -80,6 +80,7 @@ MPhys - University of Exeter | Lead AI Developer - HLN Group | Founder/CEO - Hel
 | [BDNM-PLAC](https://github.com/mgc2375/BDNM-PLAC) | — *(no code detected)* |
 | [openclaw](https://github.com/mgc2375/openclaw) | TypeScript, Swift, JavaScript, Kotlin, Shell, CSS, Python, Go, Rust, Ruby, HTML, PowerShell, Dockerfile |
 | [suite-cortex-mcp](https://github.com/mgc2375/suite-cortex-mcp) | JavaScript, HTML, Python, Shell |
+| revit-write-mcp *(private)* | C#, PowerShell |
 | iOS-27.2.1-0-click-persistent-RCE-kernel-root- *(private)* | — *(no code detected)* |
 | Helix-Lock *(private)* | Makefile, CMake, C, C++, Inno Setup, TypeScript |
 | Helix-Lock-Dongle *(private)* | Makefile, C++, CMake, C, Inno Setup, TypeScript |
@@ -120,6 +121,8 @@ MPhys - University of Exeter | Lead AI Developer - HLN Group | Founder/CEO - Hel
 
 **Private** *(not linked)*
 
+- **revit-write-mcp** *(private)* — Live, reviewed, verified writes to the open Revit model from Claude (C# MCP server + Revit add-in)   
+  `C#` · `PowerShell`
 - **iOS-27.2.1-0-click-persistent-RCE-kernel-root-** *(private)* — work in progress 0-click exploit chain iOS 27.2.1 with full RCE and persistent kernel root - TBC - No full chain POC YET
 - **Helix-Lock** *(private)* — A desktop app for encrypting your files.   
   `Makefile` · `CMake` · `C`
