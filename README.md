@@ -68,13 +68,13 @@ MPhys - University of Exeter | Lead AI Developer - HLN Group | Founder/CEO - Hel
 <!-- REPO-LANGS:START -->
 | Repository | Languages |
 |------------|-----------|
+| [bdnm-laya](https://github.com/mgc2375/bdnm-laya) | Python, C++, Cython, C, Cuda, XSLT, CMake, Jinja, JavaScript, Fortran, Meson, HTML, CSS, Roff, Shell, PowerShell, R, ANTLR, Go Template, Perl, Thrift, Objective-C, Xonsh, Nushell, Batchfile, Linker Script, Lua, Ruby, Smarty, Go, Rust |
 | [iOS-Rat-chain-26.3.1-27.1](https://github.com/mgc2375/iOS-Rat-chain-26.3.1-27.1) | Python, JavaScript, HTML, Swift, C |
 | [auto-finance](https://github.com/mgc2375/auto-finance) | — *(no code detected)* |
 | [rust-agent-runtime](https://github.com/mgc2375/rust-agent-runtime) | Rust |
 | [dcap](https://github.com/mgc2375/dcap) | Python |
 | [Weigh-transposition-benchmarks-](https://github.com/mgc2375/Weigh-transposition-benchmarks-) | — *(no code detected)* |
 | [lai](https://github.com/mgc2375/lai) | Go, Shell, C++, Python, HTML, CMake, Makefile |
-| [bdnm-laya](https://github.com/mgc2375/bdnm-laya) | Python, C++, Cython, C, Cuda, XSLT, CMake, Jinja, JavaScript, Fortran, Meson, HTML, CSS, Roff, Shell, PowerShell, R, ANTLR, Go Template, Perl, Thrift, Objective-C, Xonsh, Nushell, Batchfile, Linker Script, Lua, Ruby, Smarty, Go, Rust |
 | [cortex-mcp](https://github.com/mgc2375/cortex-mcp) | JavaScript |
 | [investor-graph](https://github.com/mgc2375/investor-graph) | PLpgSQL, TypeScript, Python, CSS, HTML |
 | [BDNM-PLAC](https://github.com/mgc2375/BDNM-PLAC) | — *(no code detected)* |
@@ -97,6 +97,8 @@ MPhys - University of Exeter | Lead AI Developer - HLN Group | Founder/CEO - Hel
 <!-- PROJECTS:START -->
 **Public**
 
+- **[bdnm-laya](https://github.com/mgc2375/bdnm-laya)** — Maps a path between a problem and its goal, letting an AI reason toward hard-to-reach answers instead of guessing.   
+  `Python` · `C++` · `Cython`
 - **[iOS-Rat-chain-26.3.1-27.1](https://github.com/mgc2375/iOS-Rat-chain-26.3.1-27.1)** — IOS rat chain built from the skeleton of DARKSWORD exploit but with modern CVEs and modelled after NSO Pegasus in terms of functionality   
   `Python` · `JavaScript` · `HTML`
 - **[auto-finance](https://github.com/mgc2375/auto-finance)**
@@ -107,8 +109,6 @@ MPhys - University of Exeter | Lead AI Developer - HLN Group | Founder/CEO - Hel
 - **[Weigh-transposition-benchmarks-](https://github.com/mgc2375/Weigh-transposition-benchmarks-)** — Benchmark test for weight transposition - distillation of skills via direct weight editing executed via transposition. Testing transposition of GLM 5.3 skills into qwen 2.5 coder
 - **[lai](https://github.com/mgc2375/lai)** — A tiny local AI agent for the terminal — runs GGUF models with shell, file and MCP tools, in two dependency-free binaries.   
   `Go` · `Shell` · `C++`
-- **[bdnm-laya](https://github.com/mgc2375/bdnm-laya)** — Maps a path between a problem and its goal, letting an AI reason toward hard-to-reach answers instead of guessing.   
-  `Python` · `C++` · `Cython`
 - **[cortex-mcp](https://github.com/mgc2375/cortex-mcp)** — One MCP that turns ~25 upstreams into 600+ security tools behind a plan-then-arm safety gate.   
   `JavaScript`
 - **[investor-graph](https://github.com/mgc2375/investor-graph)** — A shared network map that shows who can introduce you to whom, without exposing anyone's contacts.   
