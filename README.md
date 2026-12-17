@@ -31,17 +31,18 @@ MPhys - University of Exeter | Lead AI Developer - HLN Group | Founder/CEO - Hel
 ![Shell](https://img.shields.io/badge/Shell-4EAA25?style=flat-square&logo=gnubash&logoColor=white)
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
 ![CUDA](https://img.shields.io/badge/CUDA-76B900?style=flat-square&logo=nvidia&logoColor=white)
+![C#](https://img.shields.io/badge/C%23-512BD4?style=flat-square&logo=csharp&logoColor=white)
 ![XSLT](https://img.shields.io/badge/XSLT-EB8CEB?style=flat-square)
 ![CMake](https://img.shields.io/badge/CMake-064F8C?style=flat-square&logo=cmake&logoColor=white)
 ![Jinja](https://img.shields.io/badge/Jinja-B41717?style=flat-square&logo=jinja&logoColor=white)
 ![Go](https://img.shields.io/badge/Go-00ADD8?style=flat-square&logo=go&logoColor=white)
 ![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=flat-square&logo=jupyter&logoColor=white)
 ![Rust](https://img.shields.io/badge/Rust-000000?style=flat-square&logo=rust&logoColor=white)
-![C#](https://img.shields.io/badge/C%23-512BD4?style=flat-square&logo=csharp&logoColor=white)
 ![PowerShell](https://img.shields.io/badge/PowerShell-5391FE?style=flat-square&logo=powershell&logoColor=white)
 ![Fortran](https://img.shields.io/badge/Fortran-734F96?style=flat-square&logo=fortran&logoColor=white)
 ![Ruby](https://img.shields.io/badge/Ruby-CC342D?style=flat-square&logo=ruby&logoColor=white)
 ![Meson](https://img.shields.io/badge/Meson-007800?style=flat-square&logo=meson&logoColor=white)
+![Objective-C](https://img.shields.io/badge/Objective--C-438EFF?style=flat-square&logo=apple&logoColor=white)
 ![Roff](https://img.shields.io/badge/Roff-ECDEBE?style=flat-square&logoColor=black)
 ![PL/pgSQL](https://img.shields.io/badge/PL%2FpgSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
 ![Docker](https://img.shields.io/badge/Dockerfile-2496ED?style=flat-square&logo=docker&logoColor=white)
@@ -52,7 +53,6 @@ MPhys - University of Exeter | Lead AI Developer - HLN Group | Founder/CEO - Hel
 ![Perl](https://img.shields.io/badge/Perl-39457E?style=flat-square&logo=perl&logoColor=white)
 ![Thrift](https://img.shields.io/badge/Thrift-D22128?style=flat-square&logo=apache&logoColor=white)
 ![Batchfile](https://img.shields.io/badge/Batchfile-C1F12E?style=flat-square&logo=windowsterminal&logoColor=black)
-![Objective-C](https://img.shields.io/badge/Objective--C-438EFF?style=flat-square&logo=apple&logoColor=white)
 ![Xonsh](https://img.shields.io/badge/Xonsh-5C6BC0?style=flat-square)
 ![Nushell](https://img.shields.io/badge/Nushell-4E9A06?style=flat-square&logo=nushell&logoColor=white)
 ![Inno Setup](https://img.shields.io/badge/Inno%20Setup-264478?style=flat-square)
@@ -68,6 +68,7 @@ MPhys - University of Exeter | Lead AI Developer - HLN Group | Founder/CEO - Hel
 <!-- REPO-LANGS:START -->
 | Repository | Languages |
 |------------|-----------|
+| [Claude-Skydive](https://github.com/mgc2375/Claude-Skydive) | C#, Objective-C, C, Python, PowerShell, Shell |
 | [bdnm-laya](https://github.com/mgc2375/bdnm-laya) | Python, C++, Cython, C, Cuda, XSLT, CMake, Jinja, JavaScript, Fortran, Meson, HTML, CSS, Roff, Shell, PowerShell, R, ANTLR, Go Template, Perl, Thrift, Objective-C, Xonsh, Nushell, Batchfile, Linker Script, Lua, Ruby, Smarty, Go, Rust |
 | [iOS-Rat-chain-26.3.1-27.1](https://github.com/mgc2375/iOS-Rat-chain-26.3.1-27.1) | Python, JavaScript, HTML, Swift, C |
 | [auto-finance](https://github.com/mgc2375/auto-finance) | — *(no code detected)* |
@@ -97,6 +98,8 @@ MPhys - University of Exeter | Lead AI Developer - HLN Group | Founder/CEO - Hel
 <!-- PROJECTS:START -->
 **Public**
 
+- **[Claude-Skydive](https://github.com/mgc2375/Claude-Skydive)** — Skydive but for claude - built for AI powered Autodesk modifications and live computer control   
+  `C#` · `Objective-C` · `C`
 - **[bdnm-laya](https://github.com/mgc2375/bdnm-laya)** — Maps a path between a problem and its goal, letting an AI reason toward hard-to-reach answers instead of guessing.   
   `Python` · `C++` · `Cython`
 - **[iOS-Rat-chain-26.3.1-27.1](https://github.com/mgc2375/iOS-Rat-chain-26.3.1-27.1)** — IOS rat chain built from the skeleton of DARKSWORD exploit but with modern CVEs and modelled after NSO Pegasus in terms of functionality   
