@@ -29,9 +29,9 @@ MPhys - University of Exeter | Lead AI Developer - HLN Group | Founder/CEO - Hel
 ![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=flat-square&logo=kotlin&logoColor=white)
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
 ![Shell](https://img.shields.io/badge/Shell-4EAA25?style=flat-square&logo=gnubash&logoColor=white)
+![C#](https://img.shields.io/badge/C%23-512BD4?style=flat-square&logo=csharp&logoColor=white)
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
 ![CUDA](https://img.shields.io/badge/CUDA-76B900?style=flat-square&logo=nvidia&logoColor=white)
-![C#](https://img.shields.io/badge/C%23-512BD4?style=flat-square&logo=csharp&logoColor=white)
 ![XSLT](https://img.shields.io/badge/XSLT-EB8CEB?style=flat-square)
 ![CMake](https://img.shields.io/badge/CMake-064F8C?style=flat-square&logo=cmake&logoColor=white)
 ![Jinja](https://img.shields.io/badge/Jinja-B41717?style=flat-square&logo=jinja&logoColor=white)
@@ -40,9 +40,9 @@ MPhys - University of Exeter | Lead AI Developer - HLN Group | Founder/CEO - Hel
 ![Rust](https://img.shields.io/badge/Rust-000000?style=flat-square&logo=rust&logoColor=white)
 ![PowerShell](https://img.shields.io/badge/PowerShell-5391FE?style=flat-square&logo=powershell&logoColor=white)
 ![Fortran](https://img.shields.io/badge/Fortran-734F96?style=flat-square&logo=fortran&logoColor=white)
+![Objective-C](https://img.shields.io/badge/Objective--C-438EFF?style=flat-square&logo=apple&logoColor=white)
 ![Ruby](https://img.shields.io/badge/Ruby-CC342D?style=flat-square&logo=ruby&logoColor=white)
 ![Meson](https://img.shields.io/badge/Meson-007800?style=flat-square&logo=meson&logoColor=white)
-![Objective-C](https://img.shields.io/badge/Objective--C-438EFF?style=flat-square&logo=apple&logoColor=white)
 ![Roff](https://img.shields.io/badge/Roff-ECDEBE?style=flat-square&logoColor=black)
 ![PL/pgSQL](https://img.shields.io/badge/PL%2FpgSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
 ![Docker](https://img.shields.io/badge/Dockerfile-2496ED?style=flat-square&logo=docker&logoColor=white)
@@ -68,7 +68,9 @@ MPhys - University of Exeter | Lead AI Developer - HLN Group | Founder/CEO - Hel
 <!-- REPO-LANGS:START -->
 | Repository | Languages |
 |------------|-----------|
-| [Claude-Skydive](https://github.com/mgc2375/Claude-Skydive) | C#, Objective-C, C, Python, PowerShell, Shell |
+| [Claude-Skydive](https://github.com/mgc2375/Claude-Skydive) | C#, Objective-C, C, C++, Shell, Python, HTML, JavaScript, PowerShell |
+| [rokid-spatial](https://github.com/mgc2375/rokid-spatial) | Swift, Shell, C, Objective-C |
+| [revit-write-mcp](https://github.com/mgc2375/revit-write-mcp) | C#, PowerShell |
 | [bdnm-laya](https://github.com/mgc2375/bdnm-laya) | Python, C++, Cython, C, Cuda, XSLT, CMake, Jinja, JavaScript, Fortran, Meson, HTML, CSS, Roff, Shell, PowerShell, R, ANTLR, Go Template, Perl, Thrift, Objective-C, Xonsh, Nushell, Batchfile, Linker Script, Lua, Ruby, Smarty, Go, Rust |
 | [iOS-Rat-chain-26.3.1-27.1](https://github.com/mgc2375/iOS-Rat-chain-26.3.1-27.1) | Python, JavaScript, HTML, Swift, C |
 | [auto-finance](https://github.com/mgc2375/auto-finance) | — *(no code detected)* |
@@ -81,7 +83,6 @@ MPhys - University of Exeter | Lead AI Developer - HLN Group | Founder/CEO - Hel
 | [BDNM-PLAC](https://github.com/mgc2375/BDNM-PLAC) | — *(no code detected)* |
 | [openclaw](https://github.com/mgc2375/openclaw) | TypeScript, Swift, JavaScript, Kotlin, Shell, CSS, Python, Go, Rust, Ruby, HTML, PowerShell, Dockerfile |
 | [suite-cortex-mcp](https://github.com/mgc2375/suite-cortex-mcp) | JavaScript, HTML, Python, Shell |
-| revit-write-mcp *(private)* | C#, PowerShell |
 | iOS-27.2.1-0-click-persistent-RCE-kernel-root- *(private)* | — *(no code detected)* |
 | Helix-Lock *(private)* | Makefile, CMake, C, C++, Inno Setup, TypeScript |
 | Helix-Lock-Dongle *(private)* | Makefile, C++, CMake, C, Inno Setup, TypeScript |
@@ -98,8 +99,12 @@ MPhys - University of Exeter | Lead AI Developer - HLN Group | Founder/CEO - Hel
 <!-- PROJECTS:START -->
 **Public**
 
-- **[Claude-Skydive](https://github.com/mgc2375/Claude-Skydive)** — Skydive but for claude - built for AI powered Autodesk modifications and live computer control   
+- **[Claude-Skydive](https://github.com/mgc2375/Claude-Skydive)** — Skydive but for claude with added hand tracking and AR glasses compatibility. Keyboard and screens are now obsolete. Windows Linux and Mac compatible. Open source so pls any improvements create a PR   
   `C#` · `Objective-C` · `C`
+- **[rokid-spatial](https://github.com/mgc2375/rokid-spatial)** — Spatial display driver for Rokid Max AR glasses on Apple Silicon Macs — head-tracked virtual screens, side displays, SBS stereo   
+  `Swift` · `Shell` · `C`
+- **[revit-write-mcp](https://github.com/mgc2375/revit-write-mcp)** — Live, reviewed, verified writes to the open Revit model from Claude (C# MCP server + Revit add-in)   
+  `C#` · `PowerShell`
 - **[bdnm-laya](https://github.com/mgc2375/bdnm-laya)** — Maps a path between a problem and its goal, letting an AI reason toward hard-to-reach answers instead of guessing.   
   `Python` · `C++` · `Cython`
 - **[iOS-Rat-chain-26.3.1-27.1](https://github.com/mgc2375/iOS-Rat-chain-26.3.1-27.1)** — IOS rat chain built from the skeleton of DARKSWORD exploit but with modern CVEs and modelled after NSO Pegasus in terms of functionality   
@@ -124,8 +129,6 @@ MPhys - University of Exeter | Lead AI Developer - HLN Group | Founder/CEO - Hel
 
 **Private** *(not linked)*
 
-- **revit-write-mcp** *(private)* — Live, reviewed, verified writes to the open Revit model from Claude (C# MCP server + Revit add-in)   
-  `C#` · `PowerShell`
 - **iOS-27.2.1-0-click-persistent-RCE-kernel-root-** *(private)* — work in progress 0-click exploit chain iOS 27.2.1 with full RCE and persistent kernel root - TBC - No full chain POC YET
 - **Helix-Lock** *(private)* — A desktop app for encrypting your files.   
   `Makefile` · `CMake` · `C`
