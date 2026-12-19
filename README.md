@@ -68,7 +68,7 @@ MPhys - University of Exeter | Lead AI Developer - HLN Group | Founder/CEO - Hel
 <!-- REPO-LANGS:START -->
 | Repository | Languages |
 |------------|-----------|
-| [Claude-Skydive](https://github.com/mgc2375/Claude-Skydive) | C#, Objective-C, C, C++, Shell, Python, HTML, JavaScript, PowerShell |
+| [Claude-Skydive](https://github.com/mgc2375/Claude-Skydive) | C#, Swift, Objective-C, C, Shell, C++, HTML, JavaScript, PowerShell |
 | [rokid-spatial](https://github.com/mgc2375/rokid-spatial) | Swift, Shell, C, Objective-C |
 | [revit-write-mcp](https://github.com/mgc2375/revit-write-mcp) | C#, PowerShell |
 | [bdnm-laya](https://github.com/mgc2375/bdnm-laya) | Python, C++, Cython, C, Cuda, XSLT, CMake, Jinja, JavaScript, Fortran, Meson, HTML, CSS, Roff, Shell, PowerShell, R, ANTLR, Go Template, Perl, Thrift, Objective-C, Xonsh, Nushell, Batchfile, Linker Script, Lua, Ruby, Smarty, Go, Rust |
@@ -100,7 +100,7 @@ MPhys - University of Exeter | Lead AI Developer - HLN Group | Founder/CEO - Hel
 **Public**
 
 - **[Claude-Skydive](https://github.com/mgc2375/Claude-Skydive)** — Skydive but for claude with added hand tracking and AR glasses compatibility. Keyboard and screens are now obsolete. Windows Linux and Mac compatible. Open source so pls any improvements create a PR   
-  `C#` · `Objective-C` · `C`
+  `C#` · `Swift` · `Objective-C`
 - **[rokid-spatial](https://github.com/mgc2375/rokid-spatial)** — Spatial display driver for Rokid Max AR glasses on Apple Silicon Macs — head-tracked virtual screens, side displays, SBS stereo   
   `Swift` · `Shell` · `C`
 - **[revit-write-mcp](https://github.com/mgc2375/revit-write-mcp)** — Live, reviewed, verified writes to the open Revit model from Claude (C# MCP server + Revit add-in)   
